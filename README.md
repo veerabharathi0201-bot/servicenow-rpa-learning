@@ -1,0 +1,48 @@
+# ServiceNow RPA Hub - Learning Notes
+
+Study notes from ServiceNow University courses on **RPA Hub**, written while preparing to migrate **UiPath (REFramework) bots** to ServiceNow RPA Hub. All notes are summaries in our own words, with UiPath comparisons throughout.
+
+> These are personal study notes, not official ServiceNow material. Product details change by release - check the ServiceNow documentation before relying on them.
+
+## Progress
+
+| # | Course | Level / time | Status | Notes |
+|---|---|---|---|---|
+| 1 | RPA: Introduction | Beginner, 1 h | ✅ Completed 2026-12-02 | [01-rpa-introduction](courses/01-rpa-introduction.md) |
+| 2 | RPA: Initial Setup | Beginner, 2 h 10 min | ✅ Completed 2026-12-02 (130 pts) | [02-rpa-initial-setup](courses/02-rpa-initial-setup.md) |
+| 3 | RPA: Build a Robot using Design Studio | Intermediate, 4 h | ✅ Completed 2026-12-02 (240 pts) | [03-build-a-robot](courses/03-build-a-robot.md) |
+| 4 | RPA: Record a Robot Using the Universal UI Recorder | Advanced, 1.5 h | ✅ Completed 2026-12-03 (90 pts) | [04-ui-recorder](courses/04-ui-recorder.md) |
+| 5 | Automation Center Overview | Beginner, 1 h | ✅ Completed 2026-12-03 (60 pts) | [05-automation-center](courses/05-automation-center.md) |
+| - | RPA: Deploy and Manage Robots using RPA Hub | Intermediate | ⏳ Enrolled - course content broken on ServiceNow's side | - |
+
+## Repository contents
+
+| Path | What it is |
+|---|---|
+| [cheat-sheet.md](cheat-sheet.md) | One-page summary of everything learned |
+| [courses/](courses/) | Detailed lesson-by-lesson notes for each course |
+| [quiz/quiz-bank.md](quiz/quiz-bank.md) | 73 revision questions with answers |
+| [migration/uipath-to-rpa-hub.md](migration/uipath-to-rpa-hub.md) | UiPath -> RPA Hub mapping, migration phases, account bot template |
+| [next-steps.md](next-steps.md) | Remaining courses and hands-on labs |
+
+## The big picture in 6 lines
+
+1. **Robots automate screens; Integration Hub automates APIs.** Use a robot only when the app has no API.
+2. **Build** in RPA Desktop Design Studio (Windows); **package, deploy, secure, monitor** in RPA Hub (ServiceNow instance).
+3. **Unattended** robots run alone (need RPA Login Agent); **attended** robots run beside a person.
+4. **Flow Designer and RPA Hub work both ways** - ticket handling stays in the flow, only app screen steps go in the robot.
+5. **Queues**: flow `Add Work Item to Queue` -> robot `PickWorkItem` -> legacy app (same idea as UiPath queues).
+6. **Automation Center** manages the whole lifecycle and ROI of all automations, including third-party bots.
+
+## UiPath -> ServiceNow quick map
+
+| UiPath | ServiceNow |
+|---|---|
+| Studio | RPA Desktop Design Studio |
+| Orchestrator | RPA Hub |
+| Assets | Shared Parameters |
+| Queues / Get Transaction Item | RPA Hub Queues / PickWorkItem |
+| Selectors | Universal App Connector elements |
+| App/Web Recorder | Universal Automation Recorder |
+| Workflow Analyzer | Code Quality Rules |
+| Automation Hub + Insights | Automation Center |

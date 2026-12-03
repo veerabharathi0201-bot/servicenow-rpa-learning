@@ -1,0 +1,87 @@
+# Revision quiz bank
+Revision questions. Answer first, then check the answer after the dash.
+
+## Course 1: RPA: Introduction
+1. What is a robot in ServiceNow RPA? - Software that copies human actions on a computer (not a physical machine).
+2. Name the six Automation Engine parts. - Integration Hub, Document Intelligence, Automation Center, Process Mining, Stream Connect, RPA.
+3. Where do you build robots and where do you manage them? - Build in RPA Desktop Design Studio (Windows); manage in RPA Hub (instance).
+4. Attended vs unattended? - Attended runs with a person who starts it; unattended runs alone from a schedule/trigger.
+5. Four signs a process is a good RPA candidate? - Routine, error-prone, high-volume, manual.
+6. An app has a published API. RPA or Integration Hub? - Integration Hub.
+7. Why prefer a connector over simulated clicks? - It interacts with the app directly; less fragile when the UI changes.
+8. Name four things RPA Hub does for robots. - Package/deploy to Windows machines, authentication/security, dashboards, two-way Flow Designer integration.
+9. Shared Parameters is the RPA Hub equivalent of which UiPath feature? - Orchestrator Assets.
+
+## Course 2: RPA: Initial Setup
+1. Minimum ServiceNow release for RPA Hub? - San Diego.
+2. Minimum robot PC spec? - 1 vCPU, 4 GB RAM, 20 GB free disk, Windows 10, .NET 4.7.1+, DPI scaling off.
+3. Why must DPI scaling be off? - Robots find elements by screen position; scaling shifts them.
+4. Does the dev laptop meet the minimum? - All except RAM (3.4 GB vs 4 GB).
+5. How is RPA Hub installed? - By activating its plugins (System Definition > Plugins / Application Manager, search "RPA Hub").
+6. What is the RPA Plugin Bundle? - A helper app installed automatically; do not request it.
+7. What must happen before RPA Hub is activated in production? - Approval via the ServiceNow sales account executive (paid offering).
+8. Fastest way to open Guided Setup? - Type "guided" in the menu filter.
+9. Which Guided Setup sections can an unattended-only team skip? - Attended Robots (and optionally Mutual TLS).
+10. Where do you download Design Studio and robot installers? - Robotic Process Automation > Administration > Downloads.
+11. Design Studio Connection Manager URL must start with? - https://
+12. Basic vs mTLS - which for production? - mTLS (certificate-based); Basic for labs/dev.
+13. Which extra component does an unattended robot need and why? - RPA Login Agent, to log in to / unlock Windows.
+14. What record must exist before creating robots? - Robots License Distribution.
+15. Robot limit in student/PDI instances? - 1 unattended + 1 attended.
+16. Which component is the IDE for building robots? - RPA Desktop Design Studio.
+
+## Course 3: Build a Robot using Design Studio
+1. Where do you find the methods for the currently selected object? - Object Explorer.
+2. Which plugin automates most Windows applications? - Universal App Connector.
+3. How do you create a global object? - Drag a connector from the Toolbox to Project Explorer (Global Objects).
+4. Connector vs object? - Connector = class of methods; object = an instance for a specific app.
+5. Why untick the Class screen match rule? - Matching on class is too rigid.
+6. How do you stop the capture dialog moving to type a name? - Hold Ctrl.
+7. What does a green circle mean after Refresh? - The object/element was found (linked).
+8. Two settings needed on the Start method? - Path to the .exe and AppType = Application.
+9. Which method avoids assuming the app's state? - WaitForAnyScreen.
+10. What happens if WaitForAnyScreen does not find the screen? - Control passes to ELSE (e.g. Terminate).
+11. Where are For Each and GetListItem? - Toolbox (Loops; Utilities > Reflection).
+12. What does ReadFromSheet return? - A DataTable.
+13. Why set DisplayAlerts and IsVisible to False on Excel Open? - So Excel runs silently in the background.
+14. A text field captures as a "pane". How do you fix it? - Use "Move to parent element" (blue arrow) to select the edit field.
+15. How do you choose which fields SetFields fills? - The gear icon on the activity.
+16. Method for a drop-down? - SetComboBoxItem.
+17. How do you build "C:\path\" + ID + ".png"? - Format Text with {0}{1}{2} via the Text Format Editor.
+18. How do you see a data port's value? - Hover over the port on a completed activity, or Preview Data.
+19. When does the code quality check run? - Automatically when the project is published (rules from RPA Hub).
+20. Preferred connector for browser automation and what else is needed for Chrome? - Universal App Connector + ServiceNow RPA Chrome extension (restart Chrome and Studio).
+21. Method to enter passwords securely? - SetPassword.
+22. Where does END connect in the BadgeCreator flow? - To the For Each main output, after the loop finishes.
+
+## Course 4: Record a Robot Using the Universal UI Recorder
+1. Which flow action puts record data into an RPA Hub queue? - Add Work Item to Queue.
+2. Where do you set which queue the Queue object reads? - Queue Name property (must match RPA Hub).
+3. Which Queue method gets the next item? - PickWorkItem.
+4. How do you make PickWorkItem output JSON fields? - Gear/Configuration > Properties > add each field name, exact spelling.
+5. First step in a new automation project? - Create a robot record in RPA Hub.
+6. How does the bot end cleanly when the queue is empty? - IsNullOrEmpty(WorkItemID) -> Decision -> Terminate on True.
+7. While recording, how do you stop the floating control moving? - Press Ctrl.
+8. Recorder picked `<pane>` not the text box. Fix? - Ctrl+Up until it shows `<edit>`.
+9. Which screen match rule do you untick for Badge Tool? - Class (changes on every app start).
+10. How do you make a recorded SetText use a variable? - Clear the hard-wired value to create an input port, wire the variable.
+11. Three methods that make it safe to run repeatedly? - Start, WaitForCreate (+ isCreated Decision), Close.
+
+## Course 5: Automation Center Overview
+1. What is Automation Center? - Central hub to manage, monitor and measure all automations (ServiceNow + third-party).
+2. How is it installed? - System Definition > Plugins, "Automation Center" (Automation Engine subscription).
+3. Which CMDB records do requests link to? - Automation CIs (flows, bot processes) and Business Application CIs.
+4. Minimum role to submit a request? - sn_ac.automation_business_user.
+5. Request states? - New, Planned, In Progress, Published, Deferred, Rejected.
+6. Goal vs request? - Many requests per goal; a request belongs to only one goal.
+7. Two steps before Published? - Map Automation CIs; close all tasks.
+8. Which dashboard shows incidents and changes against bots? - Executions dashboard.
+9. Filters on the Executions dashboard? - Department, Automation, Source, Application.
+10. Goal widget states on the Value dashboard? - Pending, Work in Progress, Achieved, Not Achieved.
+11. UiPath equivalent? - Automation Hub + Insights.
+
+## Applied questions (our migration)
+1. Your account bot runs hourly on a locked VM. What must be installed? - Unattended Robot + RPA Login Agent (Design Studio only on the dev machine).
+2. Which steps of an account bot belong in Flow Designer, not the robot? - SCTASK intake, assignment, closing, tagging, emails (API/ServiceNow work).
+3. Map UiPath "Type Into" x4 on one form to Design Studio. - One SetFields with four inputs.
+4. Map REFramework Init "open app and check it's ready". - Start + WaitForAnyScreen + Terminate on ELSE.
