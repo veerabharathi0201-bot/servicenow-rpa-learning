@@ -60,6 +60,8 @@ Robust-pattern reminders for migrated bots: never assume app state (wait for scr
 4. Migrate each bot into the template; re-capture UI elements; move config, queues, credentials; publish; set trigger.
 5-6. SIT, parallel run, UAT, change request, hypercare, decommission UiPath.
 
+Migration Accelerator (ServiceNow blog): bulk ingests UiPath bots from GitHub, local folder or orchestrator; scanner rates simple/medium/complex; estimator gives conversion coverage score, unsupported activities, integration summary; dashboard tracks coverage, effort, savings. ServiceNow IT migrated 66 UiPath bots and ran both in parallel to validate. See [courses/08-gaps-from-docs.md](../courses/08-gaps-from-docs.md).
+
 Open risk: public docs do not confirm Migration Accelerator support for UiPath "Windows" (.NET 6+) projects; .NET 6+ Invoke Code and libraries may not run on RPA Hub's .NET Framework robots. RPA Hub robots need Windows, .NET Framework 4.7.1+, DPI scaling off, always-on machine.
 
 ## Account bot template (create / modify / remove)

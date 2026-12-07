@@ -6,7 +6,7 @@
 - [ ] Flow Designer Essentials; Flow Designer: Error Handling
 - [ ] Integration Hub Fundamentals
 - [ ] Document Intelligence Fundamentals (only for document bots)
-- [ ] Migration Accelerator - not covered by Automation Center Overview; read the ServiceNow docs.
+- [x] Migration Accelerator - basics added from ServiceNow sources (courses/08-gaps-from-docs.md); supported UiPath versions still to confirm with ServiceNow
 
 ## Hands-on labs not done yet
 - [ ] Request a lab instance (3 days, no extensions) or use a free PDI.

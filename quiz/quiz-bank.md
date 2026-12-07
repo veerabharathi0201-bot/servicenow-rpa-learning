@@ -108,6 +108,18 @@ Revision questions. Answer first, then check the answer after the dash.
 8. A job triggers for a user who is RDP'd in. What happens? - Their session is disconnected and handed to the robot.
 9. Who configures HDR? - Release managers and admins.
 
+## Gap-fill (from ServiceNow sources)
+1. From which release are credentials managed centrally in credential groups? - Xanadu.
+2. Two external vaults RPA Hub can read from? - CyberArk and Azure Key Vault (via MID Server or direct).
+3. What does a credential group contain? - Robot credential + its TOTP, application credentials, external credentials.
+4. Which role is needed to see the Migrate button? - rpa_release_manager.
+5. What must exist for migration to reach the target instance? - Remote Instance spoke (Integration Hub subscription) + an active connection alias.
+6. Robot Pool or HDR for month-end peaks? - Robot Pool. Steady parallel work on one server? - HDR.
+7. Which group must each HDR robot's Windows user be in? - Remote Desktop Users.
+8. Which RDP policy must be disabled for HDR? - "Always prompt for password upon connection".
+9. Three things Migration Accelerator shows per bot? - Conversion coverage score, unsupported activities, integration summary.
+10. Three sources Migration Accelerator can ingest bots from? - GitHub, local system, orchestrator.
+
 ## Applied questions (our migration)
 1. Your account bot runs hourly on a locked VM. What must be installed? - Unattended Robot + RPA Login Agent (Design Studio only on the dev machine).
 2. Which steps of an account bot belong in Flow Designer, not the robot? - SCTASK intake, assignment, closing, tagging, emails (API/ServiceNow work).
