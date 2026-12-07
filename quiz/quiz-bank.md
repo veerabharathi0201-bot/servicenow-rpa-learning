@@ -97,6 +97,17 @@ Revision questions. Answer first, then check the answer after the dash.
 14. What is NOT migrated with a bot process? - Credentials.
 15. Who migrates a Published bot process? - RPA Release Manager or Administrator (Ready for Migration).
 
+## Course 7: High Density Robots
+1. What is a High Density Robot? - Several robots running bot processes at once on one machine in isolated Windows user sessions.
+2. Primary requirement for HDR? - Windows Server that supports concurrent user sessions (Remote Desktop Session Host).
+3. Which OS does HDR need? - Windows Server 2022.
+4. Five setup steps? - Install RD Session Host + add RDP users; restart; enable HDR on the robot in RPA Hub; install Unattended Robot; add user profiles.
+5. How do hardware requirements scale? - Multiply by the number of concurrent runtimes.
+6. Can HDRs join a Robot Pool? - No.
+7. When must robots on one HDR machine share a screen resolution? - When they all run the same process using Computer Vision actions.
+8. A job triggers for a user who is RDP'd in. What happens? - Their session is disconnected and handed to the robot.
+9. Who configures HDR? - Release managers and admins.
+
 ## Applied questions (our migration)
 1. Your account bot runs hourly on a locked VM. What must be installed? - Unattended Robot + RPA Login Agent (Design Studio only on the dev machine).
 2. Which steps of an account bot belong in Flow Designer, not the robot? - SCTASK intake, assignment, closing, tagging, emails (API/ServiceNow work).

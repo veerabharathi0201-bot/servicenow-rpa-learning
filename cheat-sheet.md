@@ -41,6 +41,10 @@
 - Robot Pool = dynamic robot assignment (SLA / % target). Robot Calendar + maintenance days.
 - Troubleshoot: Process Jobs + robot View Logs. Migration: Ready for Migration (credentials not migrated).
 
+## High Density Robots
+- Many robots on one Windows Server 2022 in isolated user sessions (RD Session Host). Enable HDR on the robot record, install Unattended Robot, add user profiles.
+- Hardware x number of runtimes (min 4 GB / 2 cores each). HDRs can't join a Robot Pool; robot UI one user at a time.
+
 ## Automation Center
 - Lifecycle hub for all automations (ServiceNow + third-party).
 - Request states: New, Planned, In Progress, Published, Deferred, Rejected.
