@@ -1,7 +1,7 @@
 # Next steps
 
 ## Courses still to do
-- [ ] RPA: Deploy and Manage Robots using RPA Hub - enrolled, but the course shows "Content Type Not Recognized" (ServiceNow-side issue). Retry or report to ServiceNow University support.
+- [x] RPA: Deploy and Manage Robots using RPA Hub - completed 2026-12-07
 - [ ] RPA: High Density Robots (optional, 30 min)
 - [ ] Flow Designer Essentials; Flow Designer: Error Handling
 - [ ] Integration Hub Fundamentals

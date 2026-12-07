@@ -33,6 +33,14 @@
 - **Universal Automation Recorder** (Design tab > Launch Recorder): Ctrl to freeze, Ctrl+Up to go to parent (`<pane>` -> `<edit>`), actions Click / Set text / Select item.
 - Clear a recorded value to get an input port; wrap steps with Start + WaitForCreate + Decision ... Close.
 
+## Deploy and manage robots
+- Studio Connect to Instance -> **Publish** -> Package + Package Version -> Robot record (Machine Name = hostname) -> **Bot Process Configuration** (package + version) -> Assign Assets -> Assigned Robots -> Schedule -> Publish -> Start Process.
+- Runtime: tray > Unattended Robot > Settings > URL + Basic/mTLS > Connect; robot state New -> Available.
+- Roles: rpa_admin, rpa_developer, rpa_robot (+ cmdb_read). Properties: enable_code_quality_check, restrict_package_by_severity, instance_authentication.
+- Credentials: Robot, Application, TOTP (MFA), External vault, Smart Card -> **Credential Groups** -> Process Credential Mappings.
+- Robot Pool = dynamic robot assignment (SLA / % target). Robot Calendar + maintenance days.
+- Troubleshoot: Process Jobs + robot View Logs. Migration: Ready for Migration (credentials not migrated).
+
 ## Automation Center
 - Lifecycle hub for all automations (ServiceNow + third-party).
 - Request states: New, Planned, In Progress, Published, Deferred, Rejected.

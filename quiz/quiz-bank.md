@@ -80,6 +80,23 @@ Revision questions. Answer first, then check the answer after the dash.
 10. Goal widget states on the Value dashboard? - Pending, Work in Progress, Achieved, Not Achieved.
 11. UiPath equivalent? - Automation Hub + Insights.
 
+## Course 6: Deploy and Manage Robots using RPA Hub
+1. What does publishing a Studio project create in RPA Hub? - A package (with a package version holding the zip).
+2. Which records link a package to a Windows machine? - Robot record (Machine Name = hostname) + Bot Process Configuration.
+3. What does Assign Assets do? - Builds the CMDB relationships for the bot process.
+4. When can you add or remove Assigned Robots? - Only while the bot process is not Published.
+5. How do you free a licence in a PDI? - Remove the robot from its bot process, then Retire it.
+6. What is a Robot Pool? - Dynamic assignment of robots by workload (SLA or percentage target).
+7. Role for the unattended robot service account? - sn_rpa_fdn.rpa_robot.
+8. Property that blocks publishing packages with errors? - sn_rpa_fdn.restrict_package_by_severity.
+9. Robot record state after the runtime connects? - New -> Available.
+10. Purpose of a credential group? - Reuse robot/app/TOTP credentials across bot processes.
+11. How do unattended robots handle MFA apps? - TOTP authentication credential.
+12. Two ways to start an unattended robot? - Schedule or API trigger.
+13. Where do you see failed runs? - Process Job records + robot tray View Logs.
+14. What is NOT migrated with a bot process? - Credentials.
+15. Who migrates a Published bot process? - RPA Release Manager or Administrator (Ready for Migration).
+
 ## Applied questions (our migration)
 1. Your account bot runs hourly on a locked VM. What must be installed? - Unattended Robot + RPA Login Agent (Design Studio only on the dev machine).
 2. Which steps of an account bot belong in Flow Designer, not the robot? - SCTASK intake, assignment, closing, tagging, emails (API/ServiceNow work).
