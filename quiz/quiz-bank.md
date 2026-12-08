@@ -175,6 +175,28 @@ Revision questions. Answer first, then check the answer after the dash.
 5. Where do default headers go? - Connection Attributes on the alias.
 6. REST step returns 401 - check what first? - The Basic Auth credential.
 
+## Course 14: Welcome to ServiceNow
+1. What is an instance? - One independent implementation of the platform with its own database. Organizations run several (Dev/Test/Prod) and get at least 2.
+2. How often does ServiceNow release? - Every six months.
+3. Where can you get a free instance outside a course? - The Developer Program (PDI).
+4. URL suffixes for the Service Portal and Employee Center? - /sp and /esc.
+5. How do you keep a menu open permanently? - Pin it.
+6. In a list, what is a row and what is a column? - A row is a record; a column is a field.
+7. Three parts of a filter condition? - Field, operator, value.
+8. Does Personalize List change the list for everyone? - No, only for you.
+9. Which fields can't be hidden on a form? - Mandatory fields.
+10. Two ways to hide a form field? - Uncheck its box in Personalize Form, or the Hide field icon.
+11. Save vs Submit vs Update? - Save stays on the form. Submit inserts a new record. Update saves an existing record. Submit and Update both go back.
+12. Work notes vs Additional comments? - Work notes are internal. Additional comments are customer visible and emailed to the requester.
+13. Modules that show work for you and for your group? - Service Desk > My Work and My Groups Work (needs the itil role).
+14. Two types of Visual Task Board? - Freeform and Data Driven.
+15. Which charts can you make straight from a list column? - Bar and Pie.
+16. Which part of the Visualization Designer groups data? - The configuration panel (Group by).
+17. What controls who can read or write knowledge articles? - User Criteria, set on the knowledge base.
+18. How many knowledge bases can an article be in? - One.
+19. Three kinds of Service Catalog Open Records, with their prefixes? - Requests (REQ), Items (RITM), Tasks (TASK/SCTASK).
+20. What powers Virtual Agent, and how does it hand off? - AI. It hands off to a live agent with the full conversation history.
+
 ## Applied questions (our migration)
 1. Your account bot runs hourly on a locked VM. What must be installed? - Unattended Robot + RPA Login Agent (Design Studio only on the dev machine).
 2. Which steps of an account bot belong in Flow Designer, not the robot? - SCTASK intake, assignment, closing, tagging, emails (API/ServiceNow work).

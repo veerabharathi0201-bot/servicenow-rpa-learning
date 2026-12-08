@@ -3,10 +3,21 @@
 ## Courses still to do
 - [x] RPA: Deploy and Manage Robots using RPA Hub - completed 2026-12-07
 - [x] RPA: High Density Robots - completed 2026-12-07
-- [x] Flow Fundamentals path (Introduction to Flows, Create a Flow, Create a Subflow) - completed 2026-12-08`n- [ ] Flow Error Handling (optional); Flows Micro-Certification exam
-- [x] Integration Hub Fundamentals path (Introduction, Use Store Spokes, Create New Spokes) - completed 2026-12-08`n- [ ] Integration Hub: Advanced (optional); Integration Hub Micro-Certification
+- [x] Flow Fundamentals path (Introduction to Flows, Create a Flow, Create a Subflow) - completed 2026-12-08
+- [ ] Flow Error Handling (optional); Flows Micro-Certification exam
+- [x] Integration Hub Fundamentals path (Introduction, Use Store Spokes, Create New Spokes) - completed 2026-12-08
+- [ ] Integration Hub: Advanced (optional); Integration Hub Micro-Certification
 - [ ] Document Intelligence Fundamentals (only for document bots)
 - [x] Migration Accelerator - basics added from ServiceNow sources (courses/08-gaps-from-docs.md); supported UiPath versions still to confirm with ServiceNow
+
+## Developer course list (CAD path)
+- [ ] Welcome to ServiceNow - 84%: every lesson and check is done; 8 simulator tasks need the simulator instance
+- [ ] ServiceNow Administration Fundamentals (SNAF) - on-demand, ~15.5 h
+- [ ] Scripting in ServiceNow Fundamentals (SSNF)
+- [ ] Application Development Fundamentals (ADF)
+- [x] Flow Designer Fundamentals (now the Flow Fundamentals path)
+- [x] IntegrationHub Fundamentals
+- [ ] ServiceNow Application Developer Advanced Skills (recommended)
 
 ## Hands-on labs not done yet
 - [ ] Request a lab instance (3 days, no extensions) or use a free PDI.
