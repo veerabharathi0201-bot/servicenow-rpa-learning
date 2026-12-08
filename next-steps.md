@@ -3,7 +3,7 @@
 ## Courses still to do
 - [x] RPA: Deploy and Manage Robots using RPA Hub - completed 2026-12-07
 - [x] RPA: High Density Robots - completed 2026-12-07
-- [ ] Flow Designer Essentials; Flow Designer: Error Handling
+- [x] Flow Fundamentals path (Introduction to Flows, Create a Flow, Create a Subflow) - completed 2026-12-08`n- [ ] Flow Error Handling (optional); Flows Micro-Certification exam
 - [ ] Integration Hub Fundamentals
 - [ ] Document Intelligence Fundamentals (only for document bots)
 - [x] Migration Accelerator - basics added from ServiceNow sources (courses/08-gaps-from-docs.md); supported UiPath versions still to confirm with ServiceNow

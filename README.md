@@ -15,6 +15,9 @@ Study notes from ServiceNow University courses on **RPA Hub**, written while pre
 | 5 | Automation Center Overview | Beginner, 1 h | ✅ Completed 2026-12-03 (60 pts) | [05-automation-center](courses/05-automation-center.md) |
 | 6 | RPA: Deploy and Manage Robots using RPA Hub | Intermediate, ~3 h | ✅ Completed 2026-12-07 (120 pts) | [06-deploy-and-manage](courses/06-deploy-and-manage.md) |
 | 7 | RPA: High Density Robots | Beginner, 30 min | ✅ Completed 2026-12-07 (30 pts) | [07-high-density-robots](courses/07-high-density-robots.md) |
+| 8 | Introduction to Flows | Beginner, 1.5 h | ✅ Completed 2026-12-07 (90 pts) | [09-introduction-to-flows](courses/09-introduction-to-flows.md) |
+| 9 | Create a Flow | Intermediate, 3 h | ✅ Completed 2026-12-07 (180 pts) | [10-create-a-flow](courses/10-create-a-flow.md) |
+| 10 | Create a Subflow | Intermediate, 3 h | ✅ Completed 2026-12-08 (180 pts) | [11-create-a-subflow](courses/11-create-a-subflow.md) |
 | + | Gap-fill from ServiceNow sources (credentials, Robot Pool vs HDR, migration, HDR setup, Migration Accelerator) | - | Added 2026-12-07 | [08-gaps-from-docs](courses/08-gaps-from-docs.md) |
 
 ## Repository contents
@@ -23,7 +26,7 @@ Study notes from ServiceNow University courses on **RPA Hub**, written while pre
 |---|---|
 | [cheat-sheet.md](cheat-sheet.md) | One-page summary of everything learned |
 | [courses/](courses/) | Detailed lesson-by-lesson notes for each course |
-| [quiz/quiz-bank.md](quiz/quiz-bank.md) | 107 revision questions with answers |
+| [quiz/quiz-bank.md](quiz/quiz-bank.md) | 135 revision questions with answers |
 | [migration/uipath-to-rpa-hub.md](migration/uipath-to-rpa-hub.md) | UiPath -> RPA Hub mapping, migration phases, account bot template |
 | [next-steps.md](next-steps.md) | Remaining courses and hands-on labs |
 

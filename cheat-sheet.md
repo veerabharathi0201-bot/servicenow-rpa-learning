@@ -45,6 +45,13 @@
 - Many robots on one Windows Server 2022 in isolated user sessions (RD Session Host). Enable HDR on the robot record, install Unattended Robot, add user profiles.
 - Hardware x number of runtimes (min 4 GB / 2 cores each). HDRs can't join a Robot Pool; robot UI one user at a time.
 
+## Flows (Flow Fundamentals path)
+- Workflow Studio (All > Workflow Studio). Flow = trigger + actions (+ flow logic, data pills). Subflow = no trigger; inputs/outputs; reusable. Core actions not editable; spokes = actions for one system.
+- Triggers: Record (Run Trigger: Once / For each unique change / Only if not running / For every update), Schedule, Application (Service Catalog, Inbound Email, REST API).
+- Flow logic: If/Else, For Each, Do until, Parallel, Make a decision, Wait, End Flow, Try, Go back to, Set Flow Variables, Assign Subflow Outputs.
+- Test > execution details (Completed / Waiting / Error). Activate to run. Flow history: compare, restore. Error handler for failures.
+- Account bots: Service Catalog trigger > approval > call RPA bot subflow > close SCTASK > notify.
+
 ## Automation Center
 - Lifecycle hub for all automations (ServiceNow + third-party).
 - Request states: New, Planned, In Progress, Published, Deferred, Rejected.

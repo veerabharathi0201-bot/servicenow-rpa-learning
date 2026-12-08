@@ -120,6 +120,40 @@ Revision questions. Answer first, then check the answer after the dash.
 9. Three things Migration Accelerator shows per bot? - Conversion coverage score, unsupported activities, integration summary.
 10. Three sources Migration Accelerator can ingest bots from? - GitHub, local system, orchestrator.
 
+## Course 8: Introduction to Flows
+1. Five flow components? - Flow, subflow, trigger, action, spoke.
+2. What does a subflow lack compared with a flow? - Its own trigger.
+3. Three trigger types? - Record, schedule/date, application event.
+4. How do you open Workflow Studio? - All > Workflow Studio.
+5. Two flow views? - Standard (edit) and Diagramming (visualise).
+6. Which panel shows data moving between steps? - Data.
+7. What replaces long nested if/else? - Decision table.
+8. Can flows be started from outside ServiceNow? - Yes, REST API trigger.
+
+## Course 9: Create a Flow
+1. Can you change a flow's Application after saving? - No.
+2. What does Run As = System User mean? - Elevated admin-like rights (not protected scopes such as HRSD).
+3. Four Run Trigger options? - Once, For each unique change, Only if not currently running, For every update.
+4. Which Run Trigger option can cause recursion? - For each unique change, when the flow updates its own trigger record.
+5. Can core actions be edited? - No.
+6. How do you keep a field's value from before an action changed it? - Save it to a flow variable.
+7. Does a flow test check trigger conditions? - No; activate the flow and change a record to test the trigger.
+8. Three flow states in execution details? - Completed, Waiting, Error.
+9. Flow logic to continue after an error in a block? - Try.
+10. What ends the flow inside a branch? - End Flow.
+11. Restoring from flow history - what happens to old versions? - They all remain.
+12. Main purpose of activating a flow? - Make it available to run.
+
+## Course 10: Create a Subflow
+1. What does a subflow use instead of a trigger? - Inputs (returns outputs).
+2. Where should subflows be built? - In a scoped application.
+3. Recommended maximum inputs? - 20.
+4. How do you give an output a value? - Assign Subflow Outputs.
+5. Look Up Record vs Look Up Records? - One record vs a list plus Count.
+6. Do parent flows need updating after publishing a new subflow? - No, they use the current version.
+7. What does See related flows show? - Count, names, activation status, number hidden by security.
+8. How do you turn flow steps into a subflow? - Select multiple > Convert to Subflow.
+
 ## Applied questions (our migration)
 1. Your account bot runs hourly on a locked VM. What must be installed? - Unattended Robot + RPA Login Agent (Design Studio only on the dev machine).
 2. Which steps of an account bot belong in Flow Designer, not the robot? - SCTASK intake, assignment, closing, tagging, emails (API/ServiceNow work).
