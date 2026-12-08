@@ -52,6 +52,12 @@
 - Test > execution details (Completed / Waiting / Error). Activate to run. Flow history: compare, restore. Error handler for failures.
 - Account bots: Service Catalog trigger > approval > call RPA bot subflow > close SCTASK > notify.
 
+## Integration Hub
+- Extensions to Flows: prebuilt spokes (Slack, Teams, GitHub, Azure AD...) + custom spokes. Separate subscription; plugin com.glide.hub.integrations. Usage dashboard: Transactions, Data Egress.
+- Roles: integration_hub_admin (connections, credentials, web services), flow_operator, api_analytics_read. Spoke Generator (OpenAPI, Postman, Now Assist) - admin only.
+- Custom spoke: scoped app > Action > REST step (inline for tests, then Connection & Credential Alias) > Script step parses JSON (status 200) > map outputs > Save + Publish. 401 = bad credential.
+- Account bots: use spokes/REST actions for apps with APIs; keep RPA for screen-only legacy apps.
+
 ## Automation Center
 - Lifecycle hub for all automations (ServiceNow + third-party).
 - Request states: New, Planned, In Progress, Published, Deferred, Rejected.

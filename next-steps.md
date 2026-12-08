@@ -4,7 +4,7 @@
 - [x] RPA: Deploy and Manage Robots using RPA Hub - completed 2026-12-07
 - [x] RPA: High Density Robots - completed 2026-12-07
 - [x] Flow Fundamentals path (Introduction to Flows, Create a Flow, Create a Subflow) - completed 2026-12-08`n- [ ] Flow Error Handling (optional); Flows Micro-Certification exam
-- [ ] Integration Hub Fundamentals
+- [x] Integration Hub Fundamentals path (Introduction, Use Store Spokes, Create New Spokes) - completed 2026-12-08`n- [ ] Integration Hub: Advanced (optional); Integration Hub Micro-Certification
 - [ ] Document Intelligence Fundamentals (only for document bots)
 - [x] Migration Accelerator - basics added from ServiceNow sources (courses/08-gaps-from-docs.md); supported UiPath versions still to confirm with ServiceNow
 

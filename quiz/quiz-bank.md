@@ -154,6 +154,27 @@ Revision questions. Answer first, then check the answer after the dash.
 7. What does See related flows show? - Count, names, activation status, number hidden by security.
 8. How do you turn flow steps into a subflow? - Select multiple > Convert to Subflow.
 
+## Course 11: Integration Hub: Introduction
+1. What is Integration Hub? - Extensions to Flows: prebuilt third-party actions (spokes) + tools to build custom ones.
+2. Which plugin installs it? - ServiceNow Integration Hub Installer (com.glide.hub.integrations); separate subscription.
+3. How do you check it's installed? - Plugins > "ServiceNow IntegrationHub" > Installed.
+4. Role for Connections, Credentials, Web Services, SOAP policies? - integration_hub_admin.
+5. Two tabs of the Usage dashboard? - Transactions and Data Egress.
+6. Three Spoke Generator inputs? - OpenAPI spec, Postman collection, API documentation (Now Assist).
+
+## Course 12: Use Store Spokes
+1. Slack Webhooks spoke actions? - Post a Message / Change / Incident / Problem details.
+2. Usual cause when the Slack post fails? - Invalid Webhook URL.
+3. How does the GitHub spoke authenticate? - Personal Access Token as API key on a connection.
+
+## Course 13: Create New Spokes
+1. Connection option only for testing? - Define Connection Inline.
+2. Are actions auto-saved? - No; Save and Publish manually.
+3. What does the Script step after a REST step do? - Checks status 200 and parses JSON into outputs.
+4. How do aliases help DEV/TEST/PROD? - Action uses the alias; each instance has its own active connection.
+5. Where do default headers go? - Connection Attributes on the alias.
+6. REST step returns 401 - check what first? - The Basic Auth credential.
+
 ## Applied questions (our migration)
 1. Your account bot runs hourly on a locked VM. What must be installed? - Unattended Robot + RPA Login Agent (Design Studio only on the dev machine).
 2. Which steps of an account bot belong in Flow Designer, not the robot? - SCTASK intake, assignment, closing, tagging, emails (API/ServiceNow work).
