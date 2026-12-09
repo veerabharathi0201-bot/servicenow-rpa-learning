@@ -220,6 +220,23 @@ Revision questions. Answer first, then check the answer after the dash.
 19. **Which field settings can a UI policy action change?** Mandatory, visible or hidden, and read-only.
 20. **Which two roles can view Security Center?** Admin and Security Center viewer.
 
+## Course 16: Scripting in ServiceNow Fundamentals
+
+1. **What should you try before writing a script?** Configuration, such as the Condition Builder.
+2. **Where can ServiceNow scripts run?** On the client (browser), on the server, or on a MID Server.
+3. **What does `g_form.getValue()` return for a reference field?** The sys_id of the referenced record.
+4. **Should `g_user.hasRole()` be used for security?** No. Client checks can be bypassed, so use server-side ACLs.
+5. **Which field settings can a UI policy set?** Mandatory, visible, and read-only.
+6. **Which business rule type changes the record before it is saved?** Before.
+7. **Why prefer Async business rules to After?** They run in the background, so users don't wait.
+8. **What are `current` and `previous`?** The record's new values and its values before the change.
+9. **What passes server data to client scripts?** `g_scratchpad`, filled by a display business rule.
+10. **What does Scoped GlideSystem have in place of date/time methods?** Logging methods.
+11. **How do you loop through GlideRecord results?** `gr.query()`, then `while (gr.next()) {...}`.
+12. **What is the modern alternative to GlideRecord?** GlideQuery.
+13. **How does a client script call a script include?** With GlideAjax, to a client-callable script include.
+14. **Subflow or action: which do you use for several steps with loops and conditions?** A subflow.
+
 ## Applied questions (our migration)
 1. Your account bot runs hourly on a locked VM. What must be installed? - Unattended Robot + RPA Login Agent (Design Studio only on the dev machine).
 2. Which steps of an account bot belong in Flow Designer, not the robot? - SCTASK intake, assignment, closing, tagging, emails (API/ServiceNow work).

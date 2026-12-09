@@ -13,7 +13,7 @@
 ## Developer course list (CAD path)
 - [ ] Welcome to ServiceNow - 84%: every lesson and check is done; 8 simulator tasks need the simulator instance
 - [x] ServiceNow Administration Fundamentals (SNAF) - done 100% on 2026-12-09
-- [ ] Scripting in ServiceNow Fundamentals (SSNF)
+- [x] Scripting in ServiceNow Fundamentals (SSNF) - on-demand version done 100% on 2026-12-09, quiz 100%
 - [ ] Application Development Fundamentals (ADF)
 - [x] Flow Designer Fundamentals (now the Flow Fundamentals path)
 - [x] IntegrationHub Fundamentals
