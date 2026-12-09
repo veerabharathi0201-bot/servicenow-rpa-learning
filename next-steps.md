@@ -11,7 +11,7 @@
 - [x] Migration Accelerator - basics added from ServiceNow sources (courses/08-gaps-from-docs.md); supported UiPath versions still to confirm with ServiceNow
 
 ## Developer course list (CAD path)
-- [ ] Welcome to ServiceNow - 84%: every lesson and check is done; 8 simulator tasks need the simulator instance
+- [ ] Welcome to ServiceNow - 84%: every lesson read in full and all checks at 100% (2026-12-09); 8 simulator tasks need the simulator instance
 - [x] ServiceNow Administration Fundamentals (SNAF) - done 100% on 2026-12-09
 - [x] Scripting in ServiceNow Fundamentals (SSNF) - on-demand version done 100% on 2026-12-09, quiz 100%
 - [x] Application Development Fundamentals (ADF) - on-demand 95% on 2026-12-09 (only optional items left)

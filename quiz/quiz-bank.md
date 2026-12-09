@@ -196,6 +196,21 @@ Revision questions. Answer first, then check the answer after the dash.
 18. How many knowledge bases can an article be in? - One.
 19. Three kinds of Service Catalog Open Records, with their prefixes? - Requests (REQ), Items (RITM), Tasks (TASK/SCTASK).
 20. What powers Virtual Agent, and how does it hand off? - AI. It hands off to a live agent with the full conversation history.
+21. Which table is the parent of Incident, Problem and Change Request? - Task [task].
+22. Should roles be given to users or to groups? - To groups. Users inherit the roles of every group they belong to.
+23. Which feature shows who else is viewing a record, live? - User Presence. Real-time editing adds a "pulse" icon on fields being edited.
+24. Which icon shows only the Work notes field? - Show one journal field.
+25. Is the Activity section editable? - No. It is a read-only history of who changed what, and when.
+26. What is the difference between a Freeform and a Data Driven VTB? - Freeform: personal, lanes can be renamed. Data Driven: records from a filter, lane titles fixed.
+27. Two ways to open the Visualization Designer? - Platform Analytics > Analytics Center > Create new visualization, or Library > Data Visualizations > New.
+28. What type is a chart with several series across categories? - Multidimensional chart. A time series is data over time; a score is a single value.
+29. How do you distribute a visualization? - Share (it becomes visible to authenticated users); Export is the alternative.
+30. One-time report vs Platform Analytics? - A report shows the current state; Platform Analytics tracks performance and KPIs over time.
+31. What must you do before adding a visualization to a dashboard? - Save it, and have access to the dashboard.
+32. How do you report a wrong knowledge article? - Flag it, from the Actions menu, with a reason.
+33. Which four permissions does User Criteria control on a knowledge base? - Create, read, write and retire.
+34. Where do you check the status of something you ordered? - All > Service Catalog > Open Records > Requests, Items or Tasks.
+35. Where do approvals and catalog tasks hang in REQ > RITM > SCTASK? - On the requested item (RITM).
 
 ## Course 15: ServiceNow Administration Fundamentals
 
