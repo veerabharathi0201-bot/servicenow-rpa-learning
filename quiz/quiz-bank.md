@@ -237,6 +237,22 @@ Revision questions. Answer first, then check the answer after the dash.
 13. **How does a client script call a script include?** With GlideAjax, to a client-callable script include.
 14. **Subflow or action: which do you use for several steps with loops and conditions?** A subflow.
 
+## Course 17: Application Development Fundamentals
+
+1. **Which scope should new apps use by default?** Private application scope. Use global only when you must.
+2. **Name four things to do before you build an app.** Understand the business problem, list the stakeholders, define inputs and outputs, and plan the data model and UI.
+3. **Why extend an existing table?** It inherits the parent's fields and features.
+4. **What is ServiceNow Studio?** One workspace for all app development tasks.
+5. **What do views do?** Show the right fields to each audience.
+6. **Two ways to move an app between instances?** The application repository, or source control.
+7. **How should app access be controlled?** With user and admin roles plus ACLs, not client-side APIs.
+8. **How do you debug ACLs?** With Debug Security Rules in System Security.
+9. **What do application access settings control?** Which app artifacts other scopes can use at runtime.
+10. **Where should app settings live?** In application properties.
+11. **What runs logic on a schedule and can trigger email?** A scheduled script execution that fires an event.
+12. **What should you never use on production?** The REST API Explorer.
+13. **Which framework automates app tests?** The Automated Test Framework (ATF).
+
 ## Applied questions (our migration)
 1. Your account bot runs hourly on a locked VM. What must be installed? - Unattended Robot + RPA Login Agent (Design Studio only on the dev machine).
 2. Which steps of an account bot belong in Flow Designer, not the robot? - SCTASK intake, assignment, closing, tagging, emails (API/ServiceNow work).
