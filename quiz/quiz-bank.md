@@ -197,6 +197,29 @@ Revision questions. Answer first, then check the answer after the dash.
 19. Three kinds of Service Catalog Open Records, with their prefixes? - Requests (REQ), Items (RITM), Tasks (TASK/SCTASK).
 20. What powers Virtual Agent, and how does it hand off? - AI. It hands off to a live agent with the full conversation history.
 
+## Course 15: ServiceNow Administration Fundamentals
+
+1. **What is a baseline implementation?** The apps installed on an instance before any configuration or customization.
+2. **Three ways to turn on apps and features?** Plugins, the ServiceNow Store, or a request to ServiceNow.
+3. **Where can you try an app before buying it?** On a personal developer instance or a non-production instance.
+4. **Which field type shows as a checkbox?** True/False.
+5. **How do you spot a reference field?** By the magnifying glass icon next to it.
+6. **What are the three parts of a filter condition?** Field, operator and value.
+7. **What limits a field's choices?** A dependent field.
+8. **Where do you create a new table?** In the Tables module or the Tables & Columns module.
+9. **Which role do you need to change ACLs?** security_admin, an elevated role.
+10. **In what order are ACLs checked?** Table level first, then field level. At each level the most specific rule comes first, then the general ones.
+11. **What is a base table?** A parent class that doesn't extend another table.
+12. **What does ordering a catalog item create?** A request, a requested item and a catalog task.
+13. **What are catalog variables?** The questions asked when someone orders the item.
+14. **Where is an action's output kept for later actions in a flow?** In a data pill.
+15. **What can trigger a notification?** A record inserted or updated, an event that fires, or a script.
+16. **What are the three email notification tabs?** When to send, Who will receive, and What it will contain.
+17. **Which records does an update set not capture?** Data records.
+18. **What are the steps to apply an update set?** Retrieve, Preview, Commit.
+19. **Which field settings can a UI policy action change?** Mandatory, visible or hidden, and read-only.
+20. **Which two roles can view Security Center?** Admin and Security Center viewer.
+
 ## Applied questions (our migration)
 1. Your account bot runs hourly on a locked VM. What must be installed? - Unattended Robot + RPA Login Agent (Design Studio only on the dev machine).
 2. Which steps of an account bot belong in Flow Designer, not the robot? - SCTASK intake, assignment, closing, tagging, emails (API/ServiceNow work).

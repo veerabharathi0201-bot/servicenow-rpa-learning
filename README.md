@@ -22,6 +22,7 @@ Study notes from ServiceNow University courses on **RPA Hub**, written while pre
 | 12 | Integration Hub: Use Store Spokes | Intermediate, 2.5 h | ✅ Completed 2026-12-08 (150 pts) | [13-integration-hub-store-spokes](courses/13-integration-hub-store-spokes.md) |
 | 13 | Integration Hub: Create New Spokes | Beginner, 2.5 h | ✅ Completed 2026-12-08 | [14-integration-hub-create-spokes](courses/14-integration-hub-create-spokes.md) |
 | 14 | Welcome to ServiceNow (CAD list, course 1) | Beginner, 3 h 15 min | 🟡 84% on 2026-12-08 - lessons + checks done, 8 simulator tasks pending | [15-welcome-to-servicenow](courses/15-welcome-to-servicenow.md) |
+| 15 | ServiceNow Administration Fundamentals (CAD list, course 2) | Beginner, 15 h 34 min | ✅ 100% on 2026-12-09 - all lessons, lab demos and 8 knowledge checks | [16-snaf](courses/16-snaf.md) |
 | + | Gap-fill from ServiceNow sources (credentials, Robot Pool vs HDR, migration, HDR setup, Migration Accelerator) | - | Added 2026-12-07 | [08-gaps-from-docs](courses/08-gaps-from-docs.md) |
 
 ## Repository contents
@@ -30,7 +31,7 @@ Study notes from ServiceNow University courses on **RPA Hub**, written while pre
 |---|---|
 | [cheat-sheet.md](cheat-sheet.md) | One-page summary of everything learned |
 | [courses/](courses/) | Detailed lesson-by-lesson notes for each course |
-| [quiz/quiz-bank.md](quiz/quiz-bank.md) | 170 revision questions with answers |
+| [quiz/quiz-bank.md](quiz/quiz-bank.md) | 190 revision questions with answers |
 | [migration/uipath-to-rpa-hub.md](migration/uipath-to-rpa-hub.md) | UiPath -> RPA Hub mapping, migration phases, account bot template |
 | [next-steps.md](next-steps.md) | Remaining courses and hands-on labs |
 
