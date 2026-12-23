@@ -22,7 +22,7 @@
 ## Hands-on labs not done yet
 - [ ] Request a lab instance (3 days, no extensions) or use a free PDI.
 - [ ] Install RPA Desktop Design Studio (dev laptop has 3.4 GB RAM - below the 4 GB minimum; a VM with 8 GB is better).
-- [ ] Build the BadgeCreator bot (course 3).
+- [x] Build the BadgeCreator bot (course 3) - built 2026-12-23, see [labs/badgecreator-bot.md](labs/badgecreator-bot.md)
 - [ ] Build the Visitor Robot: queue + recorder (course 4).
 - [ ] Install Unattended Robot + RPA Login Agent.
 

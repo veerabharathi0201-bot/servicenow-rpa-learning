@@ -33,6 +33,7 @@ Study notes from ServiceNow University courses on **RPA Hub**, written while pre
 |---|---|
 | [cheat-sheet.md](cheat-sheet.md) | One-page summary of everything learned |
 | [courses/](courses/) | Detailed lesson-by-lesson notes for each course |
+| [labs/badgecreator-bot.md](labs/badgecreator-bot.md) | Hands-on lab: the BadgeCreator bot, with every step, error and fix |
 | [quiz/quiz-bank.md](quiz/quiz-bank.md) | 217 revision questions with answers |
 | [migration/uipath-to-rpa-hub.md](migration/uipath-to-rpa-hub.md) | UiPath -> RPA Hub mapping, migration phases, account bot template |
 | [next-steps.md](next-steps.md) | Remaining courses and hands-on labs |
